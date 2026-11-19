@@ -1,0 +1,24 @@
+### 赵厚随 · Shiki
+
+Python / AI 应用 · 把重复的事写成脚本 · 无锡
+
+自动化专业 2027 届，写 Python 多过大模型提示词。习惯先想清楚「谁在用、解决什么问题」，再动手做一个真的能跑起来的东西。
+
+## 在做的东西
+
+| 项目 | 说明 |
+|---|---|
+| [pocket-book](https://github.com/yvgui2004/pocket-book) | 记账本：一句话记账的 Android App（Flutter + sqflite），按月预算算今日可用额度，数据只存本地 |
+| [media-filter](https://github.com/yvgui2004/media-filter) | 桌面媒体浏览器：扫描文件夹、AI 给视频打标签、批量生成 FFmpeg 命令（PySide6 + ONNX） |
+| [vidfetch](https://github.com/yvgui2004/vidfetch) | 批量视频下载器：粘多个链接、自动取格式、并行可取消下载并合并（yt-dlp + PySide6） |
+| spread | 立体声声道分离小工具 |
+
+## 找到我
+
+- Bilibili：[space.bilibili.com/285852674](https://space.bilibili.com/285852674)
+- Bilibili：[space.bilibili.com/3493138769382102](https://space.bilibili.com/3493138769382102)
+- Email：1493442405@qq.com
+
+---
+
+**English.** Automation major (class of 2027) in Wuxi, China. I build small tools that remove repeated work: a Flutter expense tracker, a desktop media browser with on-device AI tagging, and a batch video downloader. Prefer shipping something that runs over something that only looks good in a slide.
