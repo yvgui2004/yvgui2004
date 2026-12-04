@@ -19,7 +19,7 @@ Python / AI 应用 · 把重复的事写成脚本 · 无锡
 - Bilibili：[space.bilibili.com/3493138769382102](https://space.bilibili.com/3493138769382102)
 - Email：1493442405@qq.com
 - Email：yvgui2004@gmail.com
-- 
+  
 ---
 
 **English.** Automation major (class of 2027) in Wuxi, China. I build small tools that remove repeated work: a Flutter expense tracker, a desktop media browser with on-device AI tagging, and a batch video downloader. Prefer shipping something that runs over something that only looks good in a slide.
