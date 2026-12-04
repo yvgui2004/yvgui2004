@@ -11,7 +11,7 @@ Python / AI 应用 · 找实习中 · 无锡
 | [pocket-book](https://github.com/yvgui2004/pocket-book) | 记账本：一句话记账的 Android App（Flutter + sqflite），按月预算算今日可用额度，数据只存本地 |
 | [media-filter](https://github.com/yvgui2004/media-filter) | 桌面媒体浏览器：扫描文件夹、AI 给视频打标签、批量生成 FFmpeg 命令（PySide6 + ONNX） |
 | [vidfetch](https://github.com/yvgui2004/vidfetch) | 批量视频下载器：粘多个链接、自动取格式、并行可取消下载并合并（yt-dlp + PySide6） |
-| spread | 立体声声道分离小工具 |
+| [spread](https://github.com/yvgui2004/spread)  | 立体声声道分离小工具 |
 
 ## 找到我
 
