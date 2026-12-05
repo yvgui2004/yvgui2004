@@ -9,6 +9,7 @@ Python / AI 应用 · 找实习中 · 无锡
 | 项目 | 说明 |
 |---|---|
 | [pocket-book](https://github.com/yvgui2004/pocket-book) | 记账本：一句话记账的 Android App（Flutter + sqflite），按月预算算今日可用额度，数据只存本地 |
+| [media-filter-mobile](https://github.com/yvgui2004/media-filter-mobile) | 相册搜索与整理 App：本机打标、图内文字识别、智能相册、长按拖动多选、重复图片整理与批量压缩，全部在本机完成（Kotlin + Compose） |
 | [media-filter](https://github.com/yvgui2004/media-filter) | 桌面媒体浏览器：扫描文件夹、AI 给视频打标签、批量生成 FFmpeg 命令（PySide6 + ONNX） |
 | [vidfetch](https://github.com/yvgui2004/vidfetch) | 批量视频下载器：粘多个链接、自动取格式、并行可取消下载并合并（yt-dlp + PySide6） |
 | [spread](https://github.com/yvgui2004/spread)  | 立体声声道分离小工具 |
@@ -22,4 +23,4 @@ Python / AI 应用 · 找实习中 · 无锡
   
 ---
 
-**English.** Automation major (class of 2027) in Wuxi, China. I build small tools that remove repeated work: a Flutter expense tracker, a desktop media browser with on-device AI tagging, and a batch video downloader. Prefer shipping something that runs over something that only looks good in a slide.
+**English.** Automation major (class of 2027) in Wuxi, China. I build small tools that remove repeated work: a Flutter expense tracker, a local-first Android photo organizer (Kotlin + Compose), a desktop media browser with on-device AI tagging, and a batch video downloader. Prefer shipping something that runs over something that only looks good in a slide.
